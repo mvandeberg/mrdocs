@@ -1,0 +1,131 @@
+= Reference
+:mrdocs:
+
+[#index]
+== Global namespace
+
+=== Namespaces
+
+[cols=1]
+|===
+| Name
+| link:#ns[`ns`] 
+|===
+
+=== Types
+
+[cols=1]
+|===
+| Name
+| link:#R[`R`] 
+|===
+
+[#ns]
+== ns
+
+=== Types
+
+[cols=1]
+|===
+| Name
+| link:#ns-alpha[`alpha`] 
+| link:#ns-middle[`middle`] 
+| link:#ns-zeta[`zeta`] 
+|===
+
+[#ns-middle]
+== link:#ns[ns]::middle
+
+=== Synopsis
+
+Declared in `&lt;types&hyphen;table&hyphen;merge&hyphen;order&period;cpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using middle = int;
+----
+
+[#ns-alpha]
+== link:#ns[ns]::alpha
+
+=== Synopsis
+
+Declared in `&lt;types&hyphen;table&hyphen;merge&hyphen;order&period;cpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+struct alpha;
+----
+
+[#ns-zeta]
+== link:#ns[ns]::zeta
+
+=== Synopsis
+
+Declared in `&lt;types&hyphen;table&hyphen;merge&hyphen;order&period;cpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+struct zeta;
+----
+
+[#R]
+== R
+
+=== Synopsis
+
+Declared in `&lt;types&hyphen;table&hyphen;merge&hyphen;order&period;cpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+struct R;
+----
+
+=== Types
+
+[cols=1]
+|===
+| Name
+| link:#R-alpha[`alpha`] 
+| link:#R-middle[`middle`] 
+| link:#R-zeta[`zeta`] 
+|===
+
+[#R-middle]
+== link:#R[R]::middle
+
+=== Synopsis
+
+Declared in `&lt;types&hyphen;table&hyphen;merge&hyphen;order&period;cpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+using middle = int;
+----
+
+[#R-alpha]
+== link:#R[R]::alpha
+
+=== Synopsis
+
+Declared in `&lt;types&hyphen;table&hyphen;merge&hyphen;order&period;cpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+struct alpha;
+----
+
+[#R-zeta]
+== link:#R[R]::zeta
+
+=== Synopsis
+
+Declared in `&lt;types&hyphen;table&hyphen;merge&hyphen;order&period;cpp&gt;`
+
+[source,cpp,subs="verbatim,replacements,macros,-callouts"]
+----
+struct zeta;
+----
+
+
+[.small]#Created with https://www.mrdocs.com[MrDocs]#

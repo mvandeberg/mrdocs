@@ -40,6 +40,12 @@ class SortMembersFinalizer
     void
     sortMembers(NamespaceTranche& I);
 
+    // Build the merged, name-sorted Types list (Records + Typedefs) on a
+    // tranche, using the same comparator as the individual member lists.
+    template <class Tranche>
+    void
+    mergeTypes(Tranche& T);
+
     void
     sortNamespaceMembers(std::vector<SymbolID>& id);
 

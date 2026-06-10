@@ -26,26 +26,26 @@
 | Specialization of B for int&period;
 | link:#A-B-0c[`B&lt;int, 2&gt;`] 
 | Specialization of B for int with value 2&period;
-| link:#A-C-05[`C`] 
-| Main class template for C&period;
-| link:#A-C-0f[`C&lt;D, true&gt;`] 
-| Specialization of C for D with true&period;
-| link:#A-C-0c[`C&lt;int, true&gt;`] 
-| Specialization of C for int with true&period;
-| link:#A-D[`D`] 
-| Helper struct D&period;
 | link:#A-BInt[`BInt`] 
 | Specialization of B for int&period;
 | link:#A-BInt2[`BInt2`] 
 | Specialization of B for int with value 2&period;
 | link:#A-B_t[`B&lowbar;t`] 
 | Main class template for B&period;
+| link:#A-C-05[`C`] 
+| Main class template for C&period;
+| link:#A-C-0f[`C&lt;D, true&gt;`] 
+| Specialization of C for D with true&period;
+| link:#A-C-0c[`C&lt;int, true&gt;`] 
+| Specialization of C for int with true&period;
 | link:#A-CDTrue[`CDTrue`] 
 | Specialization of C for D with true&period;
 | link:#A-CIntTrue[`CIntTrue`] 
 | Specialization of C for D with true&period;
 | link:#A-C_t[`C&lowbar;t`] 
 | Main class template for C&period;
+| link:#A-D[`D`] 
+| Helper struct D&period;
 |===
 
 [#A-BInt]

@@ -17,6 +17,7 @@
 #include <mrdocs/Dom/LazyObject.hpp>
 #include <mrdocs/Metadata/Symbol/SymbolID.hpp>
 #include <mrdocs/Support/Describe.hpp>
+#include <mrdocs/Support/MapReflectedType.hpp>
 #include <vector>
 
 namespace mrdocs {
@@ -65,6 +66,18 @@ struct RecordTranche
     /** Using-declarations that pull members into the class.
     */
     std::vector<SymbolID> Usings;
+    /** Merged, name-sorted view of @ref Records and @ref Typedefs.
+
+        Computed by `SortMembersFinalizer` using the same comparator as the
+        other member lists, so the rendered "Types" table is a single sorted
+        list rather than records followed by aliases.
+
+        This field is intentionally excluded from the `MRDOCS_DESCRIBE_STRUCT`
+        member list (it duplicates @ref Records and @ref Typedefs) and is
+        exposed to the DOM via a dedicated `tag_invoke` overload below, so it
+        does not appear in XML output, equality comparison, or corpus merge.
+    */
+    std::vector<SymbolID> Types;
 };
 
 MRDOCS_DESCRIBE_STRUCT(
@@ -73,6 +86,24 @@ MRDOCS_DESCRIBE_STRUCT(
     (NamespaceAliases, Typedefs, Records, Enums, Functions,
      StaticFunctions, Variables, StaticVariables, Concepts, Guides, Usings)
 )
+
+/** Map a RecordTranche to the DOM, overlaying the merged `types` list.
+
+    @param io The IO object to map into.
+    @param T The RecordTranche to map.
+    @param domCorpus The DomCorpus context.
+*/
+template <class IO>
+void
+tag_invoke(
+    dom::LazyObjectMapTag,
+    IO& io,
+    RecordTranche const& T,
+    DomCorpus const* domCorpus)
+{
+    mapReflectedType<true>(io, T, domCorpus);
+    io.map("types", dom::LazyArray(T.Types, domCorpus));
+}
 
 /** Join every member list into a single view.
     @return Lazy view spanning all member categories.

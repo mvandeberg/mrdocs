@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mrdocs xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="https://github.com/cppalliance/mrdocs/raw/develop/mrdocs.rnc">
+<namespace>
+  <source>
+  </source>
+  <kind>namespace</kind>
+  <id>//////////////////////////8=</id>
+  <extraction>regular</extraction>
+  <namespace-tranche>
+    <namespaces>GMYc6Iz1KvKgxSAysPcbtTxcAHY=</namespaces>
+    <records>iiL9gikPcQtnSisz70tbNep58xQ=</records>
+  </namespace-tranche>
+</namespace>
+<namespace>
+  <name>ns</name>
+  <source>
+    <location>
+      <short-path>types-table-merge-order.cpp</short-path>
+      <source-path>types-table-merge-order.cpp</source-path>
+      <line-number>1</line-number>
+      <column-number>1</column-number>
+    </location>
+  </source>
+  <kind>namespace</kind>
+  <id>GMYc6Iz1KvKgxSAysPcbtTxcAHY=</id>
+  <extraction>regular</extraction>
+  <parent>//////////////////////////8=</parent>
+  <namespace-tranche>
+    <typedefs>piAaHJo122/LjcKDGYYMh8wBLfc=</typedefs>
+    <records>pyBmOKg40GGZ/hVcMCMMfnOYyXY=</records>
+    <records>tqL9g4TpGmsKEHr1eWqnUHucyQ0=</records>
+  </namespace-tranche>
+</namespace>
+<typedef>
+  <name>middle</name>
+  <source>
+    <location>
+      <short-path>types-table-merge-order.cpp</short-path>
+      <source-path>types-table-merge-order.cpp</source-path>
+      <line-number>3</line-number>
+      <column-number>5</column-number>
+    </location>
+  </source>
+  <kind>typedef</kind>
+  <id>piAaHJo122/LjcKDGYYMh8wBLfc=</id>
+  <extraction>regular</extraction>
+  <parent>GMYc6Iz1KvKgxSAysPcbtTxcAHY=</parent>
+  <named>
+    <name>
+      <kind>identifier</kind>
+      <identifier>int</identifier>
+    </name>
+  </named>
+  <is-using>1</is-using>
+</typedef>
+<record>
+  <name>alpha</name>
+  <source>
+    <location>
+      <short-path>types-table-merge-order.cpp</short-path>
+      <source-path>types-table-merge-order.cpp</source-path>
+      <line-number>2</line-number>
+      <column-number>5</column-number>
+    </location>
+  </source>
+  <kind>record</kind>
+  <id>pyBmOKg40GGZ/hVcMCMMfnOYyXY=</id>
+  <extraction>regular</extraction>
+  <parent>GMYc6Iz1KvKgxSAysPcbtTxcAHY=</parent>
+  <key-kind>struct</key-kind>
+  <record-interface>
+    <record-tranche>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+  </record-interface>
+</record>
+<record>
+  <name>zeta</name>
+  <source>
+    <location>
+      <short-path>types-table-merge-order.cpp</short-path>
+      <source-path>types-table-merge-order.cpp</source-path>
+      <line-number>4</line-number>
+      <column-number>5</column-number>
+    </location>
+  </source>
+  <kind>record</kind>
+  <id>tqL9g4TpGmsKEHr1eWqnUHucyQ0=</id>
+  <extraction>regular</extraction>
+  <parent>GMYc6Iz1KvKgxSAysPcbtTxcAHY=</parent>
+  <key-kind>struct</key-kind>
+  <record-interface>
+    <record-tranche>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+  </record-interface>
+</record>
+<record>
+  <name>R</name>
+  <source>
+    <location>
+      <short-path>types-table-merge-order.cpp</short-path>
+      <source-path>types-table-merge-order.cpp</source-path>
+      <line-number>7</line-number>
+      <column-number>1</column-number>
+    </location>
+  </source>
+  <kind>record</kind>
+  <id>iiL9gikPcQtnSisz70tbNep58xQ=</id>
+  <extraction>regular</extraction>
+  <parent>//////////////////////////8=</parent>
+  <key-kind>struct</key-kind>
+  <record-interface>
+    <record-tranche>
+      <typedefs>DJ72itvzR8ef1pdxwUc5REa0D7k=</typedefs>
+      <records>PC0VABBGS9JwiUMstidmtz2ZBdo=</records>
+      <records>V6cbQ/UWKvyVQNIcV+mXJbxIBYc=</records>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+  </record-interface>
+</record>
+<typedef>
+  <name>middle</name>
+  <source>
+    <location>
+      <short-path>types-table-merge-order.cpp</short-path>
+      <source-path>types-table-merge-order.cpp</source-path>
+      <line-number>9</line-number>
+      <column-number>5</column-number>
+    </location>
+  </source>
+  <kind>typedef</kind>
+  <id>DJ72itvzR8ef1pdxwUc5REa0D7k=</id>
+  <extraction>regular</extraction>
+  <parent>iiL9gikPcQtnSisz70tbNep58xQ=</parent>
+  <named>
+    <name>
+      <kind>identifier</kind>
+      <identifier>int</identifier>
+    </name>
+  </named>
+  <is-using>1</is-using>
+</typedef>
+<record>
+  <name>alpha</name>
+  <source>
+    <location>
+      <short-path>types-table-merge-order.cpp</short-path>
+      <source-path>types-table-merge-order.cpp</source-path>
+      <line-number>8</line-number>
+      <column-number>5</column-number>
+    </location>
+  </source>
+  <kind>record</kind>
+  <id>PC0VABBGS9JwiUMstidmtz2ZBdo=</id>
+  <extraction>regular</extraction>
+  <parent>iiL9gikPcQtnSisz70tbNep58xQ=</parent>
+  <key-kind>struct</key-kind>
+  <record-interface>
+    <record-tranche>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+  </record-interface>
+</record>
+<record>
+  <name>zeta</name>
+  <source>
+    <location>
+      <short-path>types-table-merge-order.cpp</short-path>
+      <source-path>types-table-merge-order.cpp</source-path>
+      <line-number>10</line-number>
+      <column-number>5</column-number>
+    </location>
+  </source>
+  <kind>record</kind>
+  <id>V6cbQ/UWKvyVQNIcV+mXJbxIBYc=</id>
+  <extraction>regular</extraction>
+  <parent>iiL9gikPcQtnSisz70tbNep58xQ=</parent>
+  <key-kind>struct</key-kind>
+  <record-interface>
+    <record-tranche>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+    <record-tranche>
+    </record-tranche>
+  </record-interface>
+</record>
+</mrdocs>

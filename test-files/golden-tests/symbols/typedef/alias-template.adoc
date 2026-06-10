@@ -11,8 +11,8 @@
 | Name
 | link:#A[`A`] 
 | link:#B[`B`] 
-| link:#D[`D`] 
 | link:#C[`C`] 
+| link:#D[`D`] 
 |===
 
 [#C]

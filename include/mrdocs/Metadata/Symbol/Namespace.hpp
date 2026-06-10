@@ -13,9 +13,11 @@
 #define MRDOCS_API_METADATA_SYMBOL_NAMESPACE_HPP
 
 #include <mrdocs/Dom/LazyArray.hpp>
+#include <mrdocs/Dom/LazyObject.hpp>
 #include <mrdocs/Metadata/Name.hpp>
 #include <mrdocs/Metadata/Symbol.hpp>
 #include <mrdocs/Support/Describe.hpp>
+#include <mrdocs/Support/MapReflectedType.hpp>
 #include <ranges>
 #include <vector>
 
@@ -54,6 +56,18 @@ struct NamespaceTranche {
     /** Using-declarations that introduce members.
     */
     std::vector<SymbolID> Usings;
+    /** Merged, name-sorted view of @ref Records and @ref Typedefs.
+
+        Computed by `SortMembersFinalizer` using the same comparator as the
+        other member lists, so the rendered "Types" table is a single sorted
+        list rather than records followed by aliases.
+
+        This field is intentionally excluded from the `MRDOCS_DESCRIBE_STRUCT`
+        member list (it duplicates @ref Records and @ref Typedefs) and is
+        exposed to the DOM via a dedicated `tag_invoke` overload below, so it
+        does not appear in XML output, equality comparison, or corpus merge.
+    */
+    std::vector<SymbolID> Types;
 
 };
 
@@ -63,6 +77,24 @@ MRDOCS_DESCRIBE_STRUCT(
     (Namespaces, NamespaceAliases, Typedefs, Records, Enums,
      Functions, Variables, Concepts, Guides, Usings)
 )
+
+/** Map a NamespaceTranche to the DOM, overlaying the merged `types` list.
+
+    @param io The IO object to map into.
+    @param T The NamespaceTranche to map.
+    @param domCorpus The DomCorpus context.
+*/
+template <class IO>
+void
+tag_invoke(
+    dom::LazyObjectMapTag,
+    IO& io,
+    NamespaceTranche const& T,
+    DomCorpus const* domCorpus)
+{
+    mapReflectedType<true>(io, T, domCorpus);
+    io.map("types", dom::LazyArray(T.Types, domCorpus));
+}
 
 /** Join all tranche member lists into a single view.
     @return Lazy view spanning every category stored in the tranche.

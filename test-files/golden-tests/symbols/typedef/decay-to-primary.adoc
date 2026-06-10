@@ -9,11 +9,11 @@
 [cols=1]
 |===
 | Name
+| link:#A0[`A0`] 
+| link:#A1[`A1`] 
 | link:#S0-03[`S0`] 
 | link:#S0-09[`S0&lt;short&gt;`] 
 | link:#S0-00[`S0&lt;void&gt;`] 
-| link:#A0[`A0`] 
-| link:#A1[`A1`] 
 |===
 
 [#A0]

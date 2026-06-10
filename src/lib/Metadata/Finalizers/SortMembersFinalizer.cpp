@@ -271,6 +271,21 @@ sortMembers(std::vector<SymbolID>& ids)
     std::ranges::sort(ids, pred);
 }
 
+template <class Tranche>
+void
+SortMembersFinalizer::
+mergeTypes(Tranche& T)
+{
+    // Merge the already-sorted records and typedefs into a single list and
+    // re-sort it with the canonical comparator so the rendered "Types" table
+    // is one sorted list rather than records followed by aliases.
+    T.Types.clear();
+    T.Types.reserve(T.Records.size() + T.Typedefs.size());
+    T.Types.insert(T.Types.end(), T.Records.begin(), T.Records.end());
+    T.Types.insert(T.Types.end(), T.Typedefs.begin(), T.Typedefs.end());
+    sortMembers(T.Types);
+}
+
 void
 SortMembersFinalizer::
 sortMembers(NamespaceTranche& T)
@@ -285,6 +300,7 @@ sortMembers(NamespaceTranche& T)
     sortMembers(T.Concepts);
     sortMembers(T.Guides);
     sortMembers(T.Usings);
+    mergeTypes(T);
 }
 
 void
@@ -302,6 +318,7 @@ sortMembers(RecordTranche& T)
     sortMembers(T.Concepts);
     sortMembers(T.Guides);
     sortMembers(T.Usings);
+    mergeTypes(T);
 }
 
 void
